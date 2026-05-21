@@ -1,0 +1,120 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f2f5ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    
+}
+
+
+main{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.section{
+    width:500px;
+    min-height:400px;
+    background:#56b56D;
+    border-radius:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    /* background-image: url(Palindrome_slideshare_english_grammar-6-2048.webp);
+     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height:100vh; */
+}
+
+.box{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    width:80%;
+}
+
+.section .box input{
+    padding:20px;
+    width:100%;
+    border-radius:1rem;
+    font-size:1.5rem;
+    border:none;
+    outline:none;
+    text-align:center;
+
+    box-shadow:0 0 5px rgba(0,0,0,0.2);
+}
+
+button{
+    padding:15px;
+    border-radius:1rem;
+    font-size:1.5rem;
+    border:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#result{
+    text-align:center;
+    font-size:1.5rem;
+    font-weight:bold;
+    color: #0d0e0e;
+    padding-bottom: 50px;
+}
+
+
+
+
+.dark{
+ background:#1e1e1e;
+}
+
+.dark .section{
+ background:#333;
+ color:white;
+}
+
+.dark input{
+ background:#444;
+ color:white;
+}
+
+.dark button{
+ background:#555;
+ color:white;
+}
+
+@media(max-width:600px){
+
+.section{
+    width:90%;
+}
+
+.box{
+    width:90%;
+}
+
+.section .box input{
+    font-size:1rem;
+    padding:15px;
+}
+
+button{
+    font-size:1rem;
+}
+
+}
